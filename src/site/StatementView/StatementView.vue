@@ -3,7 +3,7 @@
     <h1 class="statement-title">Accessibility statement</h1>
     <p class="statement-lede">
       What this site aims for, how it is tested, and what is known to fall
-      short. Last reviewed on 3 November 2026.
+      short. Last reviewed on 29 November 2026.
     </p>
 
     <section class="statement-section">
@@ -112,7 +112,8 @@
           Escape does not close the
           <a href="/showcase.html#showcase-dialog-polish">takeover dialog</a> on
           the showcase, because <code>closedby="none"</code> is the point of
-          that demo.
+          that demo. Safari 27.2 does not support the attribute yet, so there
+          Escape closes it.
         </li>
       </ul>
     </section>
@@ -229,10 +230,11 @@ const gaps = [
       'size. Measured in Chromium on 1 November 2026.',
   },
   {
-    name: 'Some lists may lose their semantics.',
+    name: 'Some lists lose their semantics in Safari.',
     detail:
       'Sixteen components remove list markers without restoring the list ' +
-      'role, so Safari may not expose them as lists. Not measured.',
+      'role, and WebKit exposes a list without markers as a plain group. ' +
+      'Read in WebKit’s source on 26 November 2026, not tried with VoiceOver.',
   },
   {
     name: 'The carousel demo ignores the theme chosen here.',

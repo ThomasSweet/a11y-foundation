@@ -8,6 +8,8 @@
       that Esc and outside-clicks can’t close, for the
       rare must-decide moment (use sparingly — trapping people is normally a
       trap to avoid). Styling reacts to the new <code>:open</code> pseudo-class.
+      Safari 27.2 supports neither attribute yet: there <kbd>Esc</kbd> closes
+      the takeover, and the toggletip closes only from its “?”.
     </p>
 
     <div class="dialog-row">
@@ -35,8 +37,9 @@
     <dialog ref="dlg" closedby="none" class="dialog-dialog">
       <h4 class="dialog-dialog-title">One quick decision</h4>
       <p class="dialog-dialog-text">
-        This dialog uses <code>closedby="none"</code>, so <kbd>Esc</kbd> and
-        clicking the backdrop do nothing — you have to choose. Reserve this for
+        This dialog uses <code>closedby="none"</code>, so in browsers that
+        support it, <kbd>Esc</kbd> and clicking the backdrop do nothing: you
+        have to choose. Reserve this for
         moments where a choice is genuinely required; normally let people out.
       </p>
       <div class="dialog-dialog-actions">
