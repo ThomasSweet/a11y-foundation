@@ -33,8 +33,14 @@
       </button>
     </div>
 
-    <dialog id="invoker-commands-dialog" class="invoker-commands-dialog">
-      <h4 class="invoker-commands-dialog-title">All of this came free</h4>
+    <dialog
+      id="invoker-commands-dialog"
+      class="invoker-commands-dialog"
+      aria-labelledby="invoker-commands-dialog-title"
+    >
+      <h4 id="invoker-commands-dialog-title" class="invoker-commands-dialog-title">
+        All of this came free
+      </h4>
       <p class="invoker-commands-dialog-text">
         Focus moved in here on its own. This dialog sits in the top layer, the
         page behind it is inert under the backdrop, and <kbd>Esc</kbd> already

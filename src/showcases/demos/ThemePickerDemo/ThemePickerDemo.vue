@@ -12,11 +12,13 @@
 
     <div class="theme-picker-grid">
       <div class="theme-picker-controls">
-        <label class="theme-picker-field">
+        <div class="theme-picker-field">
           <span class="theme-picker-label">
-            Accent hue <output class="theme-picker-out">{{ pickH }}°</output>
+            <label :for="hueId">Accent hue</label>
+            <output class="theme-picker-out" :for="hueId">{{ pickH }}°</output>
           </span>
           <input
+            :id="hueId"
             v-model.number="pickH"
             class="theme-picker-range theme-picker-hue"
             type="range"
@@ -24,13 +26,15 @@
             max="360"
             step="1"
           />
-        </label>
+        </div>
 
-        <label class="theme-picker-field">
+        <div class="theme-picker-field">
           <span class="theme-picker-label">
-            Accent lightness <output class="theme-picker-out">{{ pickL }}%</output>
+            <label :for="lightnessId">Accent lightness</label>
+            <output class="theme-picker-out" :for="lightnessId">{{ pickL }}%</output>
           </span>
           <input
+            :id="lightnessId"
             v-model.number="pickL"
             class="theme-picker-range"
             type="range"
@@ -38,7 +42,7 @@
             max="100"
             step="1"
           />
-        </label>
+        </div>
 
         <label class="theme-picker-check">
           <input v-model="bypass" type="checkbox" />
@@ -95,11 +99,14 @@
 </template>
 
 <script setup lang="ts">
-import { computed, onMounted, ref } from 'vue'
+import { computed, onMounted, ref, useId } from 'vue'
 
 import AppButton from '../../../components/AppButton/AppButton.vue'
 // Contrast maths lives in a sibling module so it's unit-testable (themePickerMath.test.ts).
 import { assessPick } from './themePickerMath'
+
+const hueId = useId()
+const lightnessId = useId()
 
 const pickH = ref(265)
 const pickL = ref(60) // starts inside the dead zone, so the clamp visibly acts
