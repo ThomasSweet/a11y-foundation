@@ -15,12 +15,12 @@ export interface MapLaw {
   layers: MapLayer[]
 }
 
-export const sourcesRead = '1 November 2026'
+export const sourcesRead = '26 November 2026'
 
 export const rowNotes: Record<string, string> = {
-  wcag20: 'Also ISO/IEC 40500:2012, the same text as an ISO standard.',
+  wcag20: 'Also ISO/IEC 40500:2012 until 2025, when the ISO version moved to 2.2.',
   wcag21: 'The version most binding law cites today.',
-  wcag22: 'The current recommendation since 2023.',
+  wcag22: 'The current recommendation since 2023, and ISO/IEC 40500:2025 since September 2025.',
   wcag30: 'Nothing to cite yet; the next draft is due late 2026.',
 }
 
@@ -102,14 +102,15 @@ export const laws: MapLaw[] = [
         kind: 'EU directive',
         name: 'Directive (EU) 2019/882, applies since 28 June 2025',
         note:
-          'Sets the obligation and presumes conformity when you meet the ' +
-          'harmonised standard.',
+          'Sets the obligation. A standard cited for it in the Official ' +
+          'Journal would presume conformity, and none is cited yet.',
       },
       {
-        kind: 'Harmonised standard',
+        kind: 'Reference standard',
         name: 'EN 301 549 V3.2.1',
         note:
-          'Clauses 9 to 11 quote WCAG. V4.1.1 quotes 2.2 AA and awaits its ' +
+          'Harmonised under the Web Accessibility Directive, not this Act; ' +
+          'clauses 9 to 11 quote WCAG. V4.1.1 quotes 2.2 AA and awaits its ' +
           'Official Journal citation.',
       },
       {

@@ -931,9 +931,9 @@ the spec.
   Firefox and WebKit 27.2 give a summary a `::marker` only while it is
   `display: list-item`, as CSS Lists defines it, so an `inline-flex` or `grid`
   summary draws none there and the prefixed rule changes nothing (2026-10-29).
-  Older Safari is not measured on this site, and the Safari release that made
-  `<summary>` a `list-item` is not confirmed: drop the prefixed rules when no
-  Safari inside the support window draws the triangle.
+  Safari 18.4 (March 2025) made the triangle a list item, per its release
+  notes, and older Safari is not measured on this site: drop the prefixed
+  rules once no Safari before 18.4 is inside the support window.
 
 ### In tests
 
@@ -953,8 +953,9 @@ the spec.
   `layout.css.prefers-color-scheme.content-override: 1` for light,
   `ui.prefersReducedMotion: 1`, `browser.display.document_color_use: 2` for
   forced colours, `ui.useAccessibilityTheme: 1` for more contrast. Firefox
-  has no Typed OM, so a scroll timeline's `currentTime` is a bare number:
-  read `getComputedTiming().progress`. Used on 2026-10-29 for Firefox 159.
+  before 161 has no Typed OM, so there a scroll timeline's `currentTime` is a
+  bare number: read `getComputedTiming().progress`. Used on 2026-10-29 for
+  Firefox 159.
 - **Playwright's own Firefox stops at launch on macOS 27** with "Could not
   find profile folder" when Firefox is installed (microsoft/playwright#42768).
   Its build names itself Firefox from Mozilla, so it looks in the installed

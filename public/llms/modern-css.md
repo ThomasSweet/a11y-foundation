@@ -121,7 +121,7 @@ Validation styling with manners — these pseudo-classes match only after the us
 
 ### CSS zoom
 
-The newly-interoperable zoom property magnifies an element AND reflows the layout around it — like the browser’s own zoom — where transform: scale() only repaints bigger and overlaps its neighbours.
+The zoom property magnifies an element AND reflows the layout around it — like the browser’s own zoom — where transform: scale() only repaints bigger and overlaps its neighbours.
 
 **Accessibility payoff:** zoom scales a component the way real users magnify — a one-line testing lens for reflow and text-resize criteria.
 

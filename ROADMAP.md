@@ -46,9 +46,20 @@ Nothing in flight.
 ### Next
 
 - **Fix what the evaluation found**, worst first, one change each: the theme
-  picker's labels and the two dialog names (1.3.1, 2.5.3, 4.1.2); then the
-  rest of [/evaluation.html](https://accessible-by-default.dev/evaluation.html).
+  picker's labels and the two dialog names (1.3.1, 2.5.3, 4.1.2); then
+  `role="list"` on the lists in Known debt (1.3.1); then the rest of
+  [/evaluation.html](https://accessible-by-default.dev/evaluation.html).
   The fixes change the statement's gap list, not the dated report.
+- **Playwright 1.65.1 and the axe pair**, one chore change. Its Firefox is
+  159, so drop `CFFIXED_USER_HOME` and its GUIDE bullet once Firefox launches
+  on the Mac without it; the checks package has the same setting. axe-core
+  and `@axe-core/playwright` move to 4.14.1 together; eslint 10.15 and
+  typescript-eslint 8.74 clear the dev-only minimatch advisory.
+- **A media state showcase.** `:playing`, `:paused` and five more are
+  Baseline since 2026-11-19 (Chrome 158, which Playwright 1.65 bundles).
+  Scope it first: a short clip with captions and a transcript, native
+  `controls`, the player's frame styled through `:has(video:playing)`, no
+  script. The statement's "no audio or video" changes with it.
 - **Distribution.** Draft the blurbs once, then submit by hand:
   [brunopulis/awesome-a11y](https://github.com/brunopulis/awesome-a11y), The
   A11y Project's resources page, VoltAgent/awesome-agent-skills and the
@@ -108,8 +119,9 @@ Nothing in flight.
   timeline** (Robust has none): 3.2.6 and 3.3.7 only. 3.1.2 lives in the
   listening room; 3.1.1 is named nowhere. When: the next timeline
   criterion, or P·03's scope.
-- **`text-box` trim** (Chrome and Safari): alignment with a modest
-  accessibility angle. When: a showcase gap.
+- **`text-box` trim** (every engine since Firefox 154; Baseline still
+  limited): alignment with a modest accessibility angle. When: a showcase
+  gap.
 - **`text-fit`**, Chrome 150 only, ready for a limited-tier slot. It would
   retire images of text and SVG `textLength` hacks for display headlines
   (1.4.5). Display type only, never body or functional text, and lead with
@@ -135,26 +147,16 @@ Nothing in flight.
 
 ### Watchlist
 
-- **Playwright 1.65**: role queries skip inert content and the page behind a
-  modal, and clicks wait on inert elements. Trigger: the release; re-run the
-  suite and the checks, and fix specs that query or click behind a dialog.
-  If its Firefox is 158 or later, drop `CFFIXED_USER_HOME` from
-  `playwright.config.ts` and its bullet in GUIDE's "In tests".
 - **Firefox and `view()` on the compositor**: version 159 runs every `view()`
   animation on the main thread (bug 1818346). Trigger: the bug ships in a
   release; re-measure showcase's scroll cost and update GUIDE's scroll-driven
   rule 2.
-- **Media state pseudo-classes** (`:playing`, `:paused` and five more):
-  web-features 3.42 has Firefox 150 and Safari 15.4, no Chrome. Trigger:
-  web-features lists a Chrome version; the monthly routine checks this, since
-  the Monday bot only reports features that already have a showcase. A
-  showcase then needs a short clip with captions and a transcript, and a
-  Playwright whose Chromium has them.
-- **Anchor positioning's badge** stays limited until Chrome and Firefox ship
-  the `position-visibility` values `anchor-valid` and `anchor-visible`,
-  although every engine ships the parts both anchor demos use. Chrome is
-  expected in 157 (web-features issue #3558). Trigger: Chrome's tick; then
-  reword "only Safari 27" in the anchor positioning summary in `registry.ts`.
+- **Anchor positioning's badge** stays limited until Firefox ships the
+  `position-visibility` values `anchor-valid` and `anchor-visible`, as Chrome
+  did in 157, although every engine ships the parts both anchor demos use.
+  Firefox 162, due 8 December, has them in beta (bug 2089512). Trigger: the
+  Monday bot reports the move; then delete the "badge reads limited"
+  sentences in both anchor entries in `registry.ts`.
 - **`border-shape`**, Chrome 147 only, for the anchor tooltip's arrow.
   Trigger: a second engine; the monthly routine checks.
 - **The OS text size on the web**: `<meta name="text-scale">` (Chrome 146)
@@ -178,16 +180,20 @@ source before touching the wording or the sources-read stamp in
 
 - **EN 301 549 V4.1.1** (WCAG 2.2 AA): published by ETSI, not yet cited in
   the Official Journal; Ireland's NDA expects the citation on 16 December
-  2026. Re-check then. When cited, the EAA chain
-  moves to the 2.2 row and the "arriving" note goes. Canada's ACA follows
-  CAN/ASC-EN 301 549 "as amended from time to time", today the 2024 adoption
-  of V3.2.1, so it stays at 2.1 AA until Canada adopts a newer version.
+  2026. Re-check then. No edition is cited under the EAA yet (V3.2.1 only
+  under the Web Accessibility Directive), hence "reference standard" in the
+  chain. When V4.1.1 is, the chain moves to the 2.2 row as the harmonised
+  standard, and the directive and "arriving" notes change. Canada's ACA
+  follows CAN/ASC-EN 301 549 "as amended from time to time", today the 2024
+  adoption of V3.2.1, so it stays at 2.1 AA until Canada adopts a newer
+  version.
 - **WCAG 3.0**: next working draft expected Q4 2026; none since September as
-  of 2026-11-01. The 3.0 row note says "late 2026" and must follow it.
+  of 2026-11-26. The 3.0 row note says "late 2026" and must follow it.
   Candidate Recommendation snapshot targeted Q4 2027.
 - **ADA Title II**: the April 2026 interim final rule (26 Apr 2027 and 26 Apr
-  2028) is challenged in court, with no ruling as of 2026-11-01. The phase-in
-  wording holds until one lands.
+  2028) is challenged in court, with no ruling as of 2026-11-26 (the reply
+  is due 18 December at the earliest). The phase-in wording holds until one
+  lands.
 - **Interop 2027**: the scope is published 2027-02-04. Then re-check the
   eight "Interop 2026" labels in `src/showcases/registry.ts` and its
   dashboard link, the showcase intro's Interop link, and the Interop 2026
@@ -227,8 +233,9 @@ change both together, and re-date it.
 - **Lists without `role="list"`.** Lists in 16 components set
   `list-style: none` without it, against the `reset.css` convention:
   CraftLinks, HubRevisions, HasSelectorDemo, HidingMatrixDemo, StandardsMap,
-  the timeline and ten more. Safari may drop their list semantics; not
-  measured.
+  the timeline and ten more. WebKit's source exposes them as plain groups
+  (read 2026-11-26), so Safari drops their semantics; not tried with
+  VoiceOver.
 - **Carousel slides follow the OS.** `CssCarouselDemo` colours them under
   `@include dark-mode`, a `prefers-color-scheme` query, so they ignore the
   reader's theme choice. `light-dark()` would follow it.
@@ -340,6 +347,7 @@ change both together, and re-date it.
 
 ## Recently done
 
+- 2026-11-29: The standards map stops calling EN 301 549 V3.2.1 harmonised under the EAA, and the ISO, anchor, Safari dialog and list wording is corrected. #126
 - 2026-11-03: Text reaches 4.5:1 in every scheme, and CI takes the sheet's grid away so axe can measure it, plus hover, placeholders and gradients. #122
 - 2026-11-03: The theme panel scrolls inside short and narrow windows, which fixes the only 1.4.4 and 1.4.10 failure the evaluation found. #121
 - 2026-11-03: The site moves to checks 0.5.0, which waits for slow widgets, and /checks/ says axe-core where it means the free engine. #120
@@ -354,7 +362,6 @@ change both together, and re-date it.
 - 2026-10-31: The site runs its own checks package: 0.2.0 pinned, every page swept in three engines, and the dialog test presses Tab now. #111
 - 2026-10-31: Test gaps closed: card and era jumps, coarse-pointer targets, live links mid-transition, shipped layers, carousel dialogs, and Recently done numbers in CI. #110
 - 2026-10-31: Back to the brief: head and page-change rules sit in layers, head comments and dead lint directives go, and GUIDE gets one comment rule. #109
-- 2026-10-31: The owed-checks list left the repo: the hub and README say hand testing is occasional, and the listening room labels its transcripts as predictions. #108
 
 Older work is in the merged pull requests and, up to 2026-10-16, in
 [docs/history/2026.md](docs/history/2026.md).

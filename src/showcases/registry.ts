@@ -302,7 +302,8 @@ const entries: Omit<Showcase, 'tier'>[] = [
     summary:
       'Let the browser decide line breaks. balance evens out short blocks ' +
       'like headings; pretty stops body copy from ending on an orphaned ' +
-      'word. Better readability for zero markup and no JS.',
+      'word in Chrome and Safari, and Firefox wraps it as usual for now. ' +
+      'Better readability for zero markup and no JS.',
     links: [
       {
         label: 'MDN: text-wrap',
@@ -415,8 +416,8 @@ const entries: Omit<Showcase, 'tier'>[] = [
       'dismissal and focus behavior for free), this replaces JS ' +
       'positioning libraries. Interop 2026 focus area. The badge reads ' +
       'limited because Baseline counts every part of anchor positioning, ' +
-      'including two position-visibility values that only Safari 27 ships ' +
-      'so far. The parts this demo uses run in all three engines.',
+      'including two position-visibility values that Firefox does not ship ' +
+      'yet. The parts this demo uses run in all three engines.',
     links: [
       {
         label: 'MDN: anchor positioning',
@@ -778,7 +779,7 @@ const entries: Omit<Showcase, 'tier'>[] = [
     title: 'CSS zoom',
     supports: 'zoom: 2',
     summary:
-      'The newly-interoperable zoom property magnifies an element AND reflows ' +
+      'The zoom property magnifies an element AND reflows ' +
       'the layout around it — like the browser’s own zoom — where transform: ' +
       'scale() only repaints bigger and overlaps its neighbours. That reflow is ' +
       'the accessible behaviour (WCAG 1.4.10), so zoom is the right tool for a ' +
@@ -904,7 +905,9 @@ const entries: Omit<Showcase, 'tier'>[] = [
       'Newer overlay ergonomics: a popover="hint" toggletip (show + dismiss ' +
       'for free) and a <dialog closedby="none"> takeover that Esc and ' +
       'outside-clicks can’t dismiss, for the rare must-decide moment. Styling ' +
-      'keys off the new :open pseudo-class. Interop 2026 focus area.',
+      'keys off the new :open pseudo-class. Interop 2026 focus area. Safari ' +
+      '27.2 supports neither attribute yet: there Esc closes the takeover, ' +
+      'and the toggletip closes only from its button.',
     links: [
       {
         label: 'MDN: dialog closedby',

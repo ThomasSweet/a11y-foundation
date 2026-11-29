@@ -198,9 +198,11 @@ no page has page-authored error text or `aria-invalid` yet, so the error check
 guards against future errors. Say "found nothing untied" on the page, not that
 the site's errors are tied.
 
-**Playwright 1.65**, when it ships, hides inert content and the page behind a
-modal from role queries and makes clicks wait on inert elements. The site's
-specs that query or click behind an open dialog may need changes then.
+**Playwright 1.65** (5 November 2026) makes actions wait while their target
+carries the `inert` attribute or sits inside an element that does. The change
+that would have hidden inert content and the page behind a modal from role
+queries was reverted before the release (microsoft/playwright#43850), so role
+queries still find them.
 
 ## 5. Practice rooms
 
