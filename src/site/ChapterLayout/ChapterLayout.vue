@@ -61,8 +61,7 @@
         :href="c.href"
         :aria-current="c.id === id ? 'page' : undefined"
       >
-        <span class="chapter-bar-n" aria-hidden="true">{{ c.no }}</span>
-        <span>{{ c.short }}</span>
+        <span class="chapter-bar-n">{{ c.no }}</span> <span>{{ c.short }}</span>
       </a>
     </nav>
 

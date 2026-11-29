@@ -45,8 +45,7 @@ Nothing in flight.
 
 ### Next
 
-- **Fix what the evaluation found**, worst first, one change each: the theme
-  picker's labels and the two dialog names (1.3.1, 2.5.3, 4.1.2); then
+- **Fix what the evaluation found**, worst first, one change each:
   `role="list"` on the lists in Known debt (1.3.1); then the rest of
   [/evaluation.html](https://accessible-by-default.dev/evaluation.html).
   The fixes change the statement's gap list, not the dated report.
@@ -347,6 +346,7 @@ change both together, and re-date it.
 
 ## Recently done
 
+- 2026-11-29: The theme picker's sliders, two showcase dialogs, the chapter bar links and the copy buttons get names that match what they show. #127
 - 2026-11-29: The standards map stops calling EN 301 549 V3.2.1 harmonised under the EAA, and the ISO, anchor, Safari dialog and list wording is corrected. #126
 - 2026-11-03: Text reaches 4.5:1 in every scheme, and CI takes the sheet's grid away so axe can measure it, plus hover, placeholders and gradients. #122
 - 2026-11-03: The theme panel scrolls inside short and narrow windows, which fixes the only 1.4.4 and 1.4.10 failure the evaluation found. #121
@@ -361,7 +361,6 @@ change both together, and re-date it.
 - 2026-10-31: The checks package has a page at /checks/, the hub gains a Tools group, and proof gains three rows axe misses. #112
 - 2026-10-31: The site runs its own checks package: 0.2.0 pinned, every page swept in three engines, and the dialog test presses Tab now. #111
 - 2026-10-31: Test gaps closed: card and era jumps, coarse-pointer targets, live links mid-transition, shipped layers, carousel dialogs, and Recently done numbers in CI. #110
-- 2026-10-31: Back to the brief: head and page-change rules sit in layers, head comments and dead lint directives go, and GUIDE gets one comment rule. #109
 
 Older work is in the merged pull requests and, up to 2026-10-16, in
 [docs/history/2026.md](docs/history/2026.md).

@@ -34,8 +34,8 @@
       </AppButton>
     </div>
 
-    <dialog ref="dlg" closedby="none" class="dialog-dialog">
-      <h4 class="dialog-dialog-title">One quick decision</h4>
+    <dialog ref="dlg" closedby="none" class="dialog-dialog" :aria-labelledby="titleId">
+      <h4 :id="titleId" class="dialog-dialog-title">One quick decision</h4>
       <p class="dialog-dialog-text">
         This dialog uses <code>closedby="none"</code>, so in browsers that
         support it, <kbd>Esc</kbd> and clicking the backdrop do nothing: you
@@ -56,6 +56,7 @@ import { ref, useId } from 'vue'
 import AppButton from '../../../components/AppButton/AppButton.vue'
 
 const tipId = useId()
+const titleId = useId()
 const dlg = ref<HTMLDialogElement | null>(null)
 </script>
 

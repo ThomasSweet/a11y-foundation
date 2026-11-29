@@ -6,10 +6,9 @@
         v-if="copyable"
         type="button"
         class="code-block-copy"
-        :aria-label="`Copy ${spokenLabel} snippet to clipboard`"
         @click="copy"
       >
-        <span aria-hidden="true">{{ copied ? 'Copied' : 'Copy' }}</span>
+        {{ copied ? 'Copied' : 'Copy' }}<span class="visually-hidden"> {{ spokenLabel }} snippet to clipboard</span>
       </button>
     </figcaption>
 

@@ -1170,7 +1170,10 @@ CSS.highlights.set('search', new Highlight(...ranges))
 
 <!-- Takeover: Esc and outside-clicks can't close it. Use sparingly —
      trapping people is normally a trap to avoid. -->
-<dialog closedby="none">…</dialog>
+<dialog closedby="none" aria-labelledby="decide-title">
+  <h2 id="decide-title">One quick decision</h2>
+  …
+</dialog>
 ```
 
 ```css
@@ -1200,7 +1203,8 @@ dialog:open {
      No JS anywhere: focus moves in, Esc closes, focus returns to the trigger. -->
 <button type="button" commandfor="dlg" command="show-modal">Open the dialog</button>
 
-<dialog id="dlg">
+<dialog id="dlg" aria-labelledby="dlg-title">
+  <h2 id="dlg-title">All of this came free</h2>
   <p>Top layer, backdrop, and focus handling — all platform-provided.</p>
   <!-- Closing is declarative too. -->
   <button type="button" commandfor="dlg" command="close">Close</button>
