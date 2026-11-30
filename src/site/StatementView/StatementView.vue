@@ -17,9 +17,13 @@
         goes through every criterion. Fixed since: the theme panel, its only
         failure under 1.4.4 and 1.4.10, now scrolls in a window too short for
         it, and the text it found below 4.5:1 under 1.4.3 now reaches it.
-        Every failure it found under 2.5.3 and 4.1.2 is fixed too: the theme
-        picker’s sliders and two showcase dialogs have names, and the chapter
-        bar’s links and the copy buttons are named as they read.
+        Every failure it found under 1.3.1, 2.5.3 and 4.1.2 is fixed too: the
+        theme picker’s sliders and two showcase dialogs have names, and the
+        chapter bar’s links and the copy buttons are named as they read. So is
+        every failure under 1.3.5, 3.1.2 and 4.1.3: the craft form’s fields
+        carry autocomplete tokens, the German phrases in the rooms’ answers
+        are marked as German, and the more contrast demo reports its result in
+        a live region.
       </p>
       <p class="statement-p">
         There is no accessibility overlay, no analytics, no third-party embed,
@@ -189,12 +193,10 @@ const gaps = [
       'rest of the site. Measured in all three engines on 2 November 2026.',
   },
   {
-    name: 'Smaller failures.',
+    name: 'The style guide’s motion swatches need a mouse.',
     detail:
-      'The craft form has no autocomplete tokens, the style guide’s motion ' +
-      'swatches respond only to hover, German phrases in the rooms’ answers ' +
-      'have no lang attribute, and one status line sits outside a live ' +
-      'region. Measured on 2 November 2026.',
+      'They play their curve only on hover, so the keyboard cannot reach ' +
+      'them. Measured on 2 November 2026.',
   },
   {
     name: 'Forced colours flatten control states.',

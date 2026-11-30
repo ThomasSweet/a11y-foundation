@@ -339,6 +339,7 @@ change both together, and re-date it.
 
 ## Recently done
 
+- 2026-11-30: Craft form fields carry autocomplete tokens, German phrases in the rooms' answers get lang, and a demo's result line becomes a live region. #130
 - 2026-11-30: Lists without markers in 16 components and the audit room's page say `role="list"`, so Safari keeps them lists, and a test checks every page. #128
 - 2026-11-29: The theme picker's sliders, two showcase dialogs, the chapter bar links and the copy buttons get names that match what they show. #127
 - 2026-11-29: The standards map stops calling EN 301 549 V3.2.1 harmonised under the EAA, and the ISO, anchor, Safari dialog and list wording is corrected. #126
@@ -353,7 +354,6 @@ change both together, and re-date it.
 - 2026-11-01: /checks/ links the README's Quick start and the changelog, says npm package up front, and the site moves to 0.4.0. #114
 - 2026-11-01: The checks package moves to 0.3.0, our own package skips the install wait, and npm and GitHub now point at /checks/. #113
 - 2026-10-31: The checks package has a page at /checks/, the hub gains a Tools group, and proof gains three rows axe misses. #112
-- 2026-10-31: The site runs its own checks package: 0.2.0 pinned, every page swept in three engines, and the dialog test presses Tab now. #111
 
 Older work is in the merged pull requests and, up to 2026-10-16, in
 [docs/history/2026.md](docs/history/2026.md).

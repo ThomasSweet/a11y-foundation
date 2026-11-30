@@ -46,6 +46,7 @@
         <TextField
           v-model="name"
           label="Display name"
+          autocomplete="nickname"
           required
           hint="Required. Shown publicly next to your comments."
         />
@@ -53,6 +54,7 @@
           v-model="email"
           label="Email"
           type="email"
+          autocomplete="email"
           pattern="[^@\s]+@[^@\s]+\.[^@\s]+"
           title="Enter an address with a domain, e.g. name@example.com"
           hint="Optional — include a domain, e.g. name@example.com."
