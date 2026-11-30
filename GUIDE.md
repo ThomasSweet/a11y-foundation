@@ -915,12 +915,13 @@ the spec.
   to `100%` on `html`, the prefixed one under a stylelint exemption. Not
   measured on this site: re-check when `web-features` lists Safari support
   for the unprefixed property, and drop the prefixed line then.
-- **Safari can drop a list's semantics from the accessibility tree when its
+- **Safari drops a list's semantics from the accessibility tree when its
   `list-style` is `none`, and `role="list"` restores them.** So `reset.css`
   strips bullets and padding only from `ul[role="list"]` and
   `ol[role="list"]`, and `tests/e2e/lists.spec.ts` fails on any list whose
-  items show no marker and that has no role. WebKit's source still does it
-  (read 2026-11-26); not tried with VoiceOver.
+  items show no marker and that has no role. Measured 2026-11-30 with
+  VoiceOver in Safari 27.2: without the role an item reads as text, with it
+  as a list item.
 - **Older WebKit draws the `<summary>` disclosure triangle as
   `::-webkit-details-marker`, which `list-style: none` does not remove.**
   On a summary that draws its own marker it would be a second one, and on a
