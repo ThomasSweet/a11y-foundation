@@ -47,7 +47,7 @@
             <span class="scroll-state-stuck-badge" aria-hidden="true">stuck</span>
           </div>
         </div>
-        <ul class="scroll-state-list">
+        <ul class="scroll-state-list" role="list">
           <li v-for="row in rows" :key="row">Row {{ row }}</li>
         </ul>
       </div>

@@ -26,7 +26,7 @@
         does the job. Eight of the swaps it asks for:
       </p>
 
-      <ul class="agent-skill-swaps">
+      <ul class="agent-skill-swaps" role="list">
         <li v-for="s in swaps" :key="s.need" class="agent-skill-swap">
           <span class="agent-skill-swap-need">{{ s.need }}</span>
           <span class="agent-skill-swap-line">

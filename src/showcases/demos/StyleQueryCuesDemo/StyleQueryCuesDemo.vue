@@ -17,7 +17,7 @@
 
     <!-- No JS: :has() flips --cues on the root; it inherits down to each status,
          where the style query reads it and adds shapes. -->
-    <ul class="service-list">
+    <ul class="service-list" role="list">
       <li v-for="s in services" :key="s.name" class="service">
         <span class="service-name">{{ s.name }}</span>
         <span

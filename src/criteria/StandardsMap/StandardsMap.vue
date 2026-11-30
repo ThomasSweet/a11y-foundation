@@ -7,7 +7,7 @@
       each law points at, so the empty row at the bottom is the lag.
     </p>
 
-    <ol class="standards-map-rows">
+    <ol class="standards-map-rows" role="list">
       <li v-for="row in rows" :key="row.id" class="standards-map-row">
         <div class="standards-map-version">
           <h4 class="standards-map-version-title">
@@ -18,7 +18,7 @@
           <p class="standards-map-version-note">{{ row.note }}</p>
         </div>
 
-        <ul v-if="row.laws.length" class="standards-map-wrappers">
+        <ul v-if="row.laws.length" class="standards-map-wrappers" role="list">
           <li v-for="law in row.laws" :key="law.id" class="standards-map-wrapper">
             <details class="standards-map-law" name="standards-map">
               <summary class="standards-map-summary">

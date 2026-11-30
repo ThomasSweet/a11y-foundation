@@ -14,7 +14,7 @@
         aria-label="Search"
       />
       <button class="non-text-contrast-btn" type="button">Filter</button>
-      <ul class="non-text-contrast-chips" aria-label="Quick filters">
+      <ul class="non-text-contrast-chips" role="list" aria-label="Quick filters">
         <li v-for="chip in chips" :key="chip" class="non-text-contrast-chip">{{ chip }}</li>
       </ul>
     </div>

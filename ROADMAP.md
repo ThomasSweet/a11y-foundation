@@ -45,9 +45,8 @@ Nothing in flight.
 
 ### Next
 
-- **Fix what the evaluation found**, worst first, one change each:
-  `role="list"` on the lists in Known debt (1.3.1); then the rest of
-  [/evaluation.html](https://accessible-by-default.dev/evaluation.html).
+- **Fix what the evaluation found**, worst first, one change each: the
+  rest of [/evaluation.html](https://accessible-by-default.dev/evaluation.html).
   The fixes change the statement's gap list, not the dated report.
 - **Playwright 1.65.1 and the axe pair**, one chore change. Its Firefox is
   159, so drop `CFFIXED_USER_HOME` and its GUIDE bullet once Firefox launches
@@ -229,12 +228,6 @@ change both together, and re-date it.
   went dark after a jump to proof's short "Performance is accessibility"
   at 1440x1000. Untried: a band pinned in `rem` just below the landing line.
   Visual only; the links carry no `aria-current`.
-- **Lists without `role="list"`.** Lists in 16 components set
-  `list-style: none` without it, against the `reset.css` convention:
-  CraftLinks, HubRevisions, HasSelectorDemo, HidingMatrixDemo, StandardsMap,
-  the timeline and ten more. WebKit's source exposes them as plain groups
-  (read 2026-11-26), so Safari drops their semantics; not tried with
-  VoiceOver.
 - **Carousel slides follow the OS.** `CssCarouselDemo` colours them under
   `@include dark-mode`, a `prefers-color-scheme` query, so they ignore the
   reader's theme choice. `light-dark()` would follow it.
@@ -346,6 +339,7 @@ change both together, and re-date it.
 
 ## Recently done
 
+- 2026-11-30: Lists without markers in 16 components and the audit room's page say `role="list"`, so Safari keeps them lists, and a test checks every page. #128
 - 2026-11-29: The theme picker's sliders, two showcase dialogs, the chapter bar links and the copy buttons get names that match what they show. #127
 - 2026-11-29: The standards map stops calling EN 301 549 V3.2.1 harmonised under the EAA, and the ISO, anchor, Safari dialog and list wording is corrected. #126
 - 2026-11-03: Text reaches 4.5:1 in every scheme, and CI takes the sheet's grid away so axe can measure it, plus hover, placeholders and gradients. #122
@@ -360,7 +354,6 @@ change both together, and re-date it.
 - 2026-11-01: The checks package moves to 0.3.0, our own package skips the install wait, and npm and GitHub now point at /checks/. #113
 - 2026-10-31: The checks package has a page at /checks/, the hub gains a Tools group, and proof gains three rows axe misses. #112
 - 2026-10-31: The site runs its own checks package: 0.2.0 pinned, every page swept in three engines, and the dialog test presses Tab now. #111
-- 2026-10-31: Test gaps closed: card and era jumps, coarse-pointer targets, live links mid-transition, shipped layers, carousel dialogs, and Recently done numbers in CI. #110
 
 Older work is in the merged pull requests and, up to 2026-10-16, in
 [docs/history/2026.md](docs/history/2026.md).

@@ -13,7 +13,7 @@
       Fix the order with <code>reading-flow: flex-visual</code>
     </label>
 
-    <ul class="reading-flow-gallery">
+    <ul class="reading-flow-gallery" role="list">
       <li v-for="n in 4" :key="n" class="reading-flow-item">
         <button type="button" class="reading-flow-card">
           <span class="reading-flow-card-num" aria-hidden="true">{{ n }}</span>

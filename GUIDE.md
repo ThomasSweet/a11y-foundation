@@ -918,8 +918,9 @@ the spec.
 - **Safari can drop a list's semantics from the accessibility tree when its
   `list-style` is `none`, and `role="list"` restores them.** So `reset.css`
   strips bullets and padding only from `ul[role="list"]` and
-  `ol[role="list"]`. Not measured on this site: a VoiceOver pass over a
-  styled list would show whether current Safari still does it.
+  `ol[role="list"]`, and `tests/e2e/lists.spec.ts` fails on any list whose
+  items show no marker and that has no role. WebKit's source still does it
+  (read 2026-11-26); not tried with VoiceOver.
 - **Older WebKit draws the `<summary>` disclosure triangle as
   `::-webkit-details-marker`, which `list-style: none` does not remove.**
   On a summary that draws its own marker it would be a second one, and on a

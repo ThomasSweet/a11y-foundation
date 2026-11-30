@@ -1,5 +1,5 @@
 <template>
-  <ul class="craft-links">
+  <ul class="craft-links" role="list">
     <li v-for="link in links" :key="link.href">
       <a :href="link.href">{{ link.label }}</a>
     </li>
