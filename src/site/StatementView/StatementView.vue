@@ -23,7 +23,9 @@
         every failure under 1.3.5, 3.1.2 and 4.1.3: the craft form’s fields
         carry autocomplete tokens, the German phrases in the rooms’ answers
         are marked as German, and the more contrast demo reports its result in
-        a live region.
+        a live region. Under 3.2.3, 3.2.4 and 3.2.6, the legal pages and the
+        style guide now share the site’s back link and footer links, in the
+        same order and under the same names.
       </p>
       <p class="statement-p">
         There is no accessibility overlay, no analytics, no third-party embed,
@@ -185,12 +187,6 @@ const gaps = [
     detail:
       'It ignores Esc and covers the content beside it. Measured in all three ' +
       'engines on 2 November 2026.',
-  },
-  {
-    name: 'The legal pages and style guide break the pattern.',
-    detail:
-      'Their header and footer links differ in order and in name from the ' +
-      'rest of the site. Measured in all three engines on 2 November 2026.',
   },
   {
     name: 'The style guide’s motion swatches need a mouse.',
