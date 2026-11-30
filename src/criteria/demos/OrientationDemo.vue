@@ -23,7 +23,7 @@
               <p class="orientation-app-layout orientation-app-layout-portrait">Portrait layout</p>
               <p class="orientation-app-layout orientation-app-layout-landscape">Landscape layout</p>
             </div>
-            <ul class="orientation-app-list">
+            <ul class="orientation-app-list" role="list">
               <li>7,204 steps</li>
               <li>3 reminders</li>
               <li>2 messages</li>

@@ -20,7 +20,7 @@
           Your subscription renews next month. Everything below should stay
           readable in one column, with only vertical scrolling.
         </p>
-        <ul class="reflow-stats">
+        <ul class="reflow-stats" role="list">
           <li v-for="stat in stats" :key="stat.label" class="reflow-stat">
             <span class="reflow-stat-value">{{ stat.value }}</span>
             <span class="reflow-stat-label">{{ stat.label }}</span>

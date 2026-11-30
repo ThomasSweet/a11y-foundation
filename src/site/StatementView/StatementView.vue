@@ -3,7 +3,7 @@
     <h1 class="statement-title">Accessibility statement</h1>
     <p class="statement-lede">
       What this site aims for, how it is tested, and what is known to fall
-      short. Last reviewed on 29 November 2026.
+      short. Last reviewed on 30 November 2026.
     </p>
 
     <section class="statement-section">
@@ -223,13 +223,6 @@ const gaps = [
     detail:
       'The links in the chapter bar are 9 pixel capitals at the default text ' +
       'size. Measured in Chromium on 1 November 2026.',
-  },
-  {
-    name: 'Some lists lose their semantics in Safari.',
-    detail:
-      'Sixteen components remove list markers without restoring the list ' +
-      'role, and WebKit exposes a list without markers as a plain group. ' +
-      'Read in WebKit’s source on 26 November 2026, not tried with VoiceOver.',
   },
   {
     name: 'The carousel demo ignores the theme chosen here.',

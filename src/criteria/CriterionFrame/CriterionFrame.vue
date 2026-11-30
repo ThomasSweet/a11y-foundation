@@ -5,7 +5,7 @@
         <span class="criterion-id">{{ id }}</span> {{ name }}
       </component>
       <!-- Metadata as text chips — never color-only; the words carry it. -->
-      <ul class="criterion-tags" aria-label="Criterion metadata">
+      <ul class="criterion-tags" role="list" aria-label="Criterion metadata">
         <li class="tag tag--principle">{{ principle }}</li>
         <li class="tag">Level {{ level }}</li>
         <li class="tag">{{ version }}</li>
@@ -42,7 +42,7 @@
       </p>
     </div>
 
-    <ul v-if="links.length" class="criterion-links">
+    <ul v-if="links.length" class="criterion-links" role="list">
       <li v-for="link in links" :key="link.href">
         <a :href="link.href" target="_blank" rel="noreferrer">
           {{ link.label }}

@@ -6,7 +6,7 @@
       and what it changed here, newest first.
     </p>
 
-    <ol class="hub-revisions-list">
+    <ol class="hub-revisions-list" role="list">
       <li v-for="revision in shown" :key="revision.id" class="hub-revision">
         <time class="hub-revision-date" :datetime="revision.date">{{ formatDate(revision.date) }}</time>
         <span class="hub-revision-area">{{ revision.area }}</span>

@@ -8,7 +8,7 @@
       — the lighter, right tool for that job. Two states, two selectors.
     </p>
 
-    <ul class="selector-list">
+    <ul class="selector-list" role="list">
       <li v-for="task in tasks" :key="task" class="selector-row">
         <label class="selector-label">
           <input v-model="selected" type="checkbox" :value="task" />

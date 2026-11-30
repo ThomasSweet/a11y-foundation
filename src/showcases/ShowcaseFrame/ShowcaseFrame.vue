@@ -90,7 +90,7 @@
       </a>
     </div>
 
-    <ul v-if="links.length" class="showcase-links">
+    <ul v-if="links.length" class="showcase-links" role="list">
       <li v-for="link in links" :key="link.href">
         <a :href="link.href" target="_blank" rel="noreferrer">
           {{ link.label }}

@@ -1,5 +1,5 @@
 <template>
-  <ol class="timeline">
+  <ol class="timeline" role="list">
     <template v-for="era in eras" :key="era.id">
       <li class="timeline-era" :class="{ 'is-new-model': era.newModel }">
         <div class="timeline-era-body">
@@ -38,7 +38,7 @@
           </div>
           <div v-else class="timeline-era-note">
             <p class="timeline-era-note-text">{{ era.note }}</p>
-            <ul v-if="era.links?.length" class="timeline-era-links">
+            <ul v-if="era.links?.length" class="timeline-era-links" role="list">
               <li v-for="link in era.links" :key="link.href">
                 <a :href="link.href" target="_blank" rel="noreferrer">
                   {{ link.label }}

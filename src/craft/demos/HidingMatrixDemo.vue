@@ -8,7 +8,7 @@
           <button type="button" class="hiding-control">Example control</button>
         </div>
       </div>
-      <ul class="hiding-readout">
+      <ul class="hiding-readout" role="list">
         <li><span aria-hidden="true">✕</span> not visible</li>
         <li><span aria-hidden="true">✕</span> not in the accessibility tree</li>
         <li><span aria-hidden="true">✕</span> not in the tab order</li>
@@ -23,7 +23,7 @@
           A screen reader reads this sentence even though the box looks empty.
         </p>
       </div>
-      <ul class="hiding-readout">
+      <ul class="hiding-readout" role="list">
         <li><span aria-hidden="true">✕</span> not visible</li>
         <li><span aria-hidden="true">✓</span> in the accessibility tree</li>
         <li>
@@ -41,7 +41,7 @@
         <p>Fully visible, and a screen reader will never mention it.</p>
         <button type="button" class="hiding-control" tabindex="-1">Example control</button>
       </div>
-      <ul class="hiding-readout">
+      <ul class="hiding-readout" role="list">
         <li><span aria-hidden="true">✓</span> visible</li>
         <li><span aria-hidden="true">✕</span> not in the accessibility tree</li>
         <li>
@@ -59,7 +59,7 @@
         <p>Visible but switched off — try clicking or tabbing to the button.</p>
         <button type="button" class="hiding-control">Example control</button>
       </div>
-      <ul class="hiding-readout">
+      <ul class="hiding-readout" role="list">
         <li><span aria-hidden="true">✓</span> visible</li>
         <li><span aria-hidden="true">✕</span> not in the accessibility tree</li>
         <li><span aria-hidden="true">✕</span> not in the tab order, not clickable</li>

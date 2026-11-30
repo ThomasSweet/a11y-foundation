@@ -8,7 +8,7 @@
       The percentages are real text, so the data stays accessible regardless.
     </p>
 
-    <ul class="attr-bars">
+    <ul class="attr-bars" role="list">
       <li v-for="m in metrics" :key="m.label" class="attr-row">
         <span class="attr-label">{{ m.label }}</span>
         <span class="attr-track" aria-hidden="true">
