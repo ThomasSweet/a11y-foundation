@@ -15,6 +15,7 @@
           :id="eagerId"
           class="user-valid-input user-valid-input-eager"
           type="email"
+          autocomplete="email"
           required
           placeholder="you@example.com"
         />
@@ -27,6 +28,7 @@
           :id="patientId"
           class="user-valid-input user-valid-input-patient"
           type="email"
+          autocomplete="email"
           required
           placeholder="you@example.com"
         />

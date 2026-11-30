@@ -11,6 +11,7 @@
       v-model="model"
       class="field-input"
       :type="type"
+      :autocomplete="autocomplete || undefined"
       :required="required || undefined"
       :pattern="pattern || undefined"
       :title="title || undefined"
@@ -31,6 +32,7 @@ const props = withDefaults(
     hint?: string
     error?: string
     type?: string
+    autocomplete?: string
     required?: boolean
     // Regex (HTML pattern) tightening native validation beyond the type; stays
     // in the constraint pipeline, so :user-invalid styling just works.
@@ -45,6 +47,7 @@ const props = withDefaults(
     hint: '',
     error: '',
     type: 'text',
+    autocomplete: '',
     required: false,
     pattern: '',
     title: '',

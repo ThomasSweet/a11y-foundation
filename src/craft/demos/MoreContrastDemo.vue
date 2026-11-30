@@ -14,21 +14,23 @@
       </label>
     </article>
 
-    <p class="more-contrast-demo-status more-contrast-demo-status-default">
-      Showing the default: a faint card border, a softer second line and a
-      shadow. The field's edge is already strong, because a field is found by
-      its edge.
-    </p>
-    <p class="more-contrast-demo-status more-contrast-demo-status-more">
-      Showing more contrast: the card border takes the system text colour, the
-      second line reads at full strength, the shadow is gone and the focus
-      ring is four pixels wide. Increase Contrast on macOS and iOS switches
-      this on without the checkbox.
-    </p>
-    <p class="more-contrast-demo-status more-contrast-demo-status-forced">
-      Forced colours are active. Your system has replaced the whole palette,
-      so the checkbox has no colours left to change.
-    </p>
+    <div role="status">
+      <p class="more-contrast-demo-status more-contrast-demo-status-default">
+        Showing the default: a faint card border, a softer second line and a
+        shadow. The field's edge is already strong, because a field is found by
+        its edge.
+      </p>
+      <p class="more-contrast-demo-status more-contrast-demo-status-more">
+        Showing more contrast: the card border takes the system text colour, the
+        second line reads at full strength, the shadow is gone and the focus
+        ring is four pixels wide. Increase Contrast on macOS and iOS switches
+        this on without the checkbox.
+      </p>
+      <p class="more-contrast-demo-status more-contrast-demo-status-forced">
+        Forced colours are active. Your system has replaced the whole palette,
+        so the checkbox has no colours left to change.
+      </p>
+    </div>
   </div>
 </template>
 

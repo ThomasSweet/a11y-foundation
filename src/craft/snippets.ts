@@ -44,7 +44,7 @@ input:user-invalid {
 <form>
   <label for="name">Display name</label>
   <p id="name-hint">Required. Shown publicly.</p>
-  <input id="name" required aria-describedby="name-hint" />
+  <input id="name" required autocomplete="nickname" aria-describedby="name-hint" />
   <button type="submit">Save</button>
 </form>`,
   },

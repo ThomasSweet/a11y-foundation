@@ -134,7 +134,11 @@ const barriers: Answer[] = [
     criterion: '1.4.1 Use of Color',
     criterionHref: 'https://www.w3.org/WAI/WCAG22/Understanding/use-of-color.html',
     caught: 'the vision-deficiency emulation (A·03), or any careful eye',
-    fix: 'Say it in text — the word "ausverkauft" is actually already doing the work here; the barrier is that only its color distinguishes it from the ticket link next to it. Add an explicit "Tickets" link text and the color becomes reinforcement, not the message.',
+    fix: [
+      'Say it in text — the word "',
+      { text: 'ausverkauft', lang: 'de' },
+      '" is actually already doing the work here; the barrier is that only its color distinguishes it from the ticket link next to it. Add an explicit "Tickets" link text and the color becomes reinforcement, not the message.',
+    ],
   },
   {
     n: 8,

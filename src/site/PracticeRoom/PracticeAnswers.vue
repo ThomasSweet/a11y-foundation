@@ -10,20 +10,19 @@
           <details class="practice-answers-reveal">
             <summary>Reveal the answer</summary>
             <div class="practice-answers-reveal-body">
-              <p>{{ a.what }}</p>
+              <p><PracticeProse :text="a.what" /></p>
               <p v-if="a.heard" class="practice-answers-heard">
-                <strong>Predicted:</strong> {{ a.heard }}
+                <strong>Predicted:</strong> <PracticeProse :text="a.heard" />
               </p>
               <p v-if="a.shouldSay" class="practice-answers-should">
-                <strong>Should say:</strong> {{ a.shouldSay }}
+                <strong>Should say:</strong> <PracticeProse :text="a.shouldSay" />
               </p>
               <p class="practice-answers-meta">
                 <a :href="a.criterionHref">WCAG {{ a.criterion }}</a>
                 · Caught by: {{ a.caught }}
               </p>
               <p>
-                {{ a.fix }}
-                <a v-if="a.fixLink" :href="a.fixLink.href">{{ a.fixLink.label }}</a>
+                <PracticeProse :text="a.fix" /> <a v-if="a.fixLink" :href="a.fixLink.href">{{ a.fixLink.label }}</a>
               </p>
             </div>
           </details>
@@ -34,6 +33,7 @@
 </template>
 
 <script setup lang="ts">
+import PracticeProse from './PracticeProse.vue'
 import PracticeSection from './PracticeSection.vue'
 import type { Answer } from './practiceAnswers'
 
