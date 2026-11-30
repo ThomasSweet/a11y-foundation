@@ -339,6 +339,7 @@ change both together, and re-date it.
 
 ## Recently done
 
+- 2026-11-30: The legal pages and the style guide put the back link first, call it Index, and share the site's footer links in the same order. #131
 - 2026-11-30: Craft form fields carry autocomplete tokens, German phrases in the rooms' answers get lang, and a demo's result line becomes a live region. #130
 - 2026-11-30: Lists without markers in 16 components and the audit room's page say `role="list"`, so Safari keeps them lists, and a test checks every page. #128
 - 2026-11-29: The theme picker's sliders, two showcase dialogs, the chapter bar links and the copy buttons get names that match what they show. #127
@@ -353,7 +354,6 @@ change both together, and re-date it.
 - 2026-11-01: The standards map's sources are re-read, and Canada's row separates the public sector date from the business one. #115
 - 2026-11-01: /checks/ links the README's Quick start and the changelog, says npm package up front, and the site moves to 0.4.0. #114
 - 2026-11-01: The checks package moves to 0.3.0, our own package skips the install wait, and npm and GitHub now point at /checks/. #113
-- 2026-10-31: The checks package has a page at /checks/, the hub gains a Tools group, and proof gains three rows axe misses. #112
 
 Older work is in the merged pull requests and, up to 2026-10-16, in
 [docs/history/2026.md](docs/history/2026.md).
