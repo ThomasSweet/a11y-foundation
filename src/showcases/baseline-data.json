@@ -132,26 +132,26 @@
   "anchor-positioning": {
     "feature": "anchor-positioning",
     "name": "Anchor positioning",
-    "baseline": false,
-    "lowDate": null,
+    "baseline": "low",
+    "lowDate": "2026-12-08",
     "highDate": null,
     "support": {
       "chrome": "157",
       "edge": "157",
-      "firefox": null,
+      "firefox": "162",
       "safari": "27"
     }
   },
   "anchor-tooltip": {
     "feature": "anchor-positioning",
     "name": "Anchor positioning",
-    "baseline": false,
-    "lowDate": null,
+    "baseline": "low",
+    "lowDate": "2026-12-08",
     "highDate": null,
     "support": {
       "chrome": "157",
       "edge": "157",
-      "firefox": null,
+      "firefox": "162",
       "safari": "27"
     }
   },

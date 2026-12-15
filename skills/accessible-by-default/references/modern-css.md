@@ -159,6 +159,32 @@ text-decoration-line: spelling-error and grammar-error draw the platform’s own
 
 - [MDN: text-decoration-line](https://developer.mozilla.org/en-US/docs/Web/CSS/text-decoration-line)
 
+### Anchor positioning
+
+Tether a popover to the element that opened it, in pure CSS.
+
+**Accessibility payoff:** Tethered UI repositions instead of clipping at viewport edges — magnified and small-screen users keep the attached panel on screen.
+
+**Guard:** `@supports (anchor-name: --a)`
+
+**Topics:** layout, interaction
+
+- [MDN: anchor positioning](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_anchor_positioning)
+- [Interop 2026 dashboard](https://wpt.fyi/interop-2026)
+
+### Anchor-positioned tooltip
+
+A hover/focus hint tethered to its trigger with anchor positioning, flipped below it by position-try-fallbacks when the top of the viewport would cut it off, with no positioning JS.
+
+**Accessibility payoff:** Position fallbacks flip the tooltip below its trigger when the top of the viewport would clip it; it opens on keyboard focus as well as hover (2.1.1) and stays hoverable and persistent (1.4.13).
+
+**Guard:** `@supports (anchor-name: --a)`
+
+**Topics:** interaction
+
+- [MDN: anchor positioning](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_anchor_positioning)
+- [WCAG: Understanding 1.4.13](https://www.w3.org/WAI/WCAG21/Understanding/content-on-hover-or-focus.html)
+
 ### contrast-color()
 
 The browser picks a contrasting text color for any background — user-generated colors, theming APIs, data-viz palettes stay readable without contrast math.
@@ -324,32 +350,6 @@ A JS accordion re-implements what <details> gives away free: button semantics, t
 ## Limited availability
 
 Not interoperable yet. Progressive enhancement only — the page must be complete without it.
-
-### Anchor positioning
-
-Tether a popover to the element that opened it, in pure CSS.
-
-**Accessibility payoff:** Tethered UI repositions instead of clipping at viewport edges — magnified and small-screen users keep the attached panel on screen.
-
-**Guard:** `@supports (anchor-name: --a)`
-
-**Topics:** layout, interaction
-
-- [MDN: anchor positioning](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_anchor_positioning)
-- [Interop 2026 dashboard](https://wpt.fyi/interop-2026)
-
-### Anchor-positioned tooltip
-
-A hover/focus hint tethered to its trigger with anchor positioning, flipped below it by position-try-fallbacks when the top of the viewport would cut it off, with no positioning JS.
-
-**Accessibility payoff:** Position fallbacks flip the tooltip below its trigger when the top of the viewport would clip it; it opens on keyboard focus as well as hover (2.1.1) and stays hoverable and persistent (1.4.13).
-
-**Guard:** `@supports (anchor-name: --a)`
-
-**Topics:** interaction
-
-- [MDN: anchor positioning](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_anchor_positioning)
-- [WCAG: Understanding 1.4.13](https://www.w3.org/WAI/WCAG21/Understanding/content-on-hover-or-focus.html)
 
 ### Rounded polygon()
 
