@@ -15,6 +15,16 @@ export const revisionsShown = 6
 
 export const revisions: Revision[] = [
   {
+    id: 'anchor-positioning-firefox-162',
+    date: '2026-12-08',
+    area: 'Showcase',
+    title: 'Firefox 162 completes Anchor positioning',
+    lead: 'Firefox 162 completes ',
+    linkText: 'Anchor positioning',
+    href: '/showcase.html#showcase-anchor-positioning',
+    tail: ', so it is Baseline newly available.',
+  },
+  {
     id: 'css-zoom-baseline-widely',
     date: '2026-11-14',
     area: 'Showcase',
