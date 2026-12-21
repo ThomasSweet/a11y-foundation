@@ -159,6 +159,32 @@ text-decoration-line: spelling-error and grammar-error draw the platform’s own
 
 - [MDN: text-decoration-line](https://developer.mozilla.org/en-US/docs/Web/CSS/text-decoration-line)
 
+### Anchor positioning
+
+Tether a popover to the element that opened it, in pure CSS.
+
+**Accessibility payoff:** Tethered UI repositions instead of clipping at viewport edges — magnified and small-screen users keep the attached panel on screen.
+
+**Guard:** `@supports (anchor-name: --a)`
+
+**Topics:** layout, interaction
+
+- [MDN: anchor positioning](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_anchor_positioning)
+- [Interop 2026 dashboard](https://wpt.fyi/interop-2026)
+
+### Anchor-positioned tooltip
+
+A hover/focus hint tethered to its trigger with anchor positioning, flipped below it by position-try-fallbacks when the top of the viewport would cut it off, with no positioning JS.
+
+**Accessibility payoff:** Position fallbacks flip the tooltip below its trigger when the top of the viewport would clip it; it opens on keyboard focus as well as hover (2.1.1) and stays hoverable and persistent (1.4.13).
+
+**Guard:** `@supports (anchor-name: --a)`
+
+**Topics:** interaction
+
+- [MDN: anchor positioning](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_anchor_positioning)
+- [WCAG: Understanding 1.4.13](https://www.w3.org/WAI/WCAG21/Understanding/content-on-hover-or-focus.html)
+
 ### contrast-color()
 
 The browser picks a contrasting text color for any background — user-generated colors, theming APIs, data-viz palettes stay readable without contrast math.
@@ -260,6 +286,18 @@ Animate an element in from display:none — entry transitions with no JS — and
 
 - [MDN: @starting-style](https://developer.mozilla.org/en-US/docs/Web/CSS/@starting-style)
 
+### Typed attr()
+
+attr() with types — read data attributes as lengths, colors, or numbers in any property, not just content.
+
+**Accessibility payoff:** The styling reads the same attribute assistive tech could expose — one source of truth for the visual and the announced value.
+
+**Guard:** `@supports (width: calc(attr(data-value type(<number>), 0) * 1%))`
+
+**Topics:** layout
+
+- [MDN: attr()](https://developer.mozilla.org/en-US/docs/Web/CSS/attr)
+
 ### field-sizing: content
 
 A textarea that grows and shrinks with its content — no scrollHeight measuring, no resize listeners, no JS.
@@ -283,6 +321,19 @@ Paint ranges of text from JS via ::highlight() — styled in CSS, with no wrappe
 **Topics:** typography
 
 - [MDN: CSS Custom Highlight API](https://developer.mozilla.org/en-US/docs/Web/API/CSS_Custom_Highlight_API)
+
+### Dialog & popover dismissal
+
+Newer overlay ergonomics: a popover="hint" toggletip (show + dismiss for free) and a <dialog closedby="none"> takeover that Esc and outside-clicks can’t dismiss, for the rare must-decide moment.
+
+**Accessibility payoff:** showModal() brings focus trapping, Esc, and an inert background from the platform — the three things hand-rolled modals get wrong.
+
+**Guard:** `@supports (selector(:open))`
+
+**Topics:** interaction
+
+- [MDN: dialog closedby](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/dialog#closedby)
+- [MDN: :open](https://developer.mozilla.org/en-US/docs/Web/CSS/:open)
 
 ### Invoker commands
 
@@ -325,32 +376,6 @@ A JS accordion re-implements what <details> gives away free: button semantics, t
 
 Not interoperable yet. Progressive enhancement only — the page must be complete without it.
 
-### Anchor positioning
-
-Tether a popover to the element that opened it, in pure CSS.
-
-**Accessibility payoff:** Tethered UI repositions instead of clipping at viewport edges — magnified and small-screen users keep the attached panel on screen.
-
-**Guard:** `@supports (anchor-name: --a)`
-
-**Topics:** layout, interaction
-
-- [MDN: anchor positioning](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_anchor_positioning)
-- [Interop 2026 dashboard](https://wpt.fyi/interop-2026)
-
-### Anchor-positioned tooltip
-
-A hover/focus hint tethered to its trigger with anchor positioning, flipped below it by position-try-fallbacks when the top of the viewport would cut it off, with no positioning JS.
-
-**Accessibility payoff:** Position fallbacks flip the tooltip below its trigger when the top of the viewport would clip it; it opens on keyboard focus as well as hover (2.1.1) and stays hoverable and persistent (1.4.13).
-
-**Guard:** `@supports (anchor-name: --a)`
-
-**Topics:** interaction
-
-- [MDN: anchor positioning](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_anchor_positioning)
-- [WCAG: Understanding 1.4.13](https://www.w3.org/WAI/WCAG21/Understanding/content-on-hover-or-focus.html)
-
 ### Rounded polygon()
 
 An arrow tag used to be a rotated-box hack or an exported image — and the export took real text with it.
@@ -375,18 +400,6 @@ Squircles, scoops, and notches as real border geometry — corner-shape reshapes
 **Topics:** layout, interaction
 
 - [MDN: corner-shape](https://developer.mozilla.org/en-US/docs/Web/CSS/corner-shape)
-
-### Typed attr()
-
-attr() with types — read data attributes as lengths, colors, or numbers in any property, not just content.
-
-**Accessibility payoff:** The styling reads the same attribute assistive tech could expose — one source of truth for the visual and the announced value.
-
-**Guard:** `@supports (width: calc(attr(data-value type(<number>), 0) * 1%))`
-
-**Topics:** layout
-
-- [MDN: attr()](https://developer.mozilla.org/en-US/docs/Web/CSS/attr)
 
 ### Customizable <select>
 
@@ -423,19 +436,6 @@ Scroll buttons and marker dots generated entirely by CSS — focusable, named (t
 **Topics:** scroll, interaction
 
 - [MDN: ::scroll-marker](https://developer.mozilla.org/en-US/docs/Web/CSS/::scroll-marker)
-
-### Dialog & popover dismissal
-
-Newer overlay ergonomics: a popover="hint" toggletip (show + dismiss for free) and a <dialog closedby="none"> takeover that Esc and outside-clicks can’t dismiss, for the rare must-decide moment.
-
-**Accessibility payoff:** showModal() brings focus trapping, Esc, and an inert background from the platform — the three things hand-rolled modals get wrong.
-
-**Guard:** `@supports (selector(:open))`
-
-**Topics:** interaction
-
-- [MDN: dialog closedby](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/dialog#closedby)
-- [MDN: :open](https://developer.mozilla.org/en-US/docs/Web/CSS/:open)
 
 ### Interest invokers (interestfor)
 
