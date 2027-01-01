@@ -38,9 +38,10 @@
     </div>
 
     <p class="corner-shape-tag">
-      <code>corner-shape</code> ships in Chrome and Edge 139+ only for now.
-      Without support the shaped buttons are plain rounded ones — fully
-      focusable, and the lesson still holds. The split with the rounded
+      <code>corner-shape</code> ships in Chrome and Edge 139+ and Safari
+      27.3+; Firefox does not have it yet. Without support the shaped
+      buttons are plain rounded ones — fully focusable, and the lesson still
+      holds. The split with the rounded
       <code>polygon()</code> showcase: when the shape is really a corner
       treatment, <code>corner-shape</code> cuts it with nothing clipped and
       nothing to rescue; arbitrary geometry — and every engine today — is

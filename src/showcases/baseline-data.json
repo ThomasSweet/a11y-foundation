@@ -132,26 +132,26 @@
   "anchor-positioning": {
     "feature": "anchor-positioning",
     "name": "Anchor positioning",
-    "baseline": false,
-    "lowDate": null,
+    "baseline": "low",
+    "lowDate": "2026-12-08",
     "highDate": null,
     "support": {
       "chrome": "157",
       "edge": "157",
-      "firefox": null,
+      "firefox": "162",
       "safari": "27"
     }
   },
   "anchor-tooltip": {
     "feature": "anchor-positioning",
     "name": "Anchor positioning",
-    "baseline": false,
-    "lowDate": null,
+    "baseline": "low",
+    "lowDate": "2026-12-08",
     "highDate": null,
     "support": {
       "chrome": "157",
       "edge": "157",
-      "firefox": null,
+      "firefox": "162",
       "safari": "27"
     }
   },
@@ -249,14 +249,14 @@
   "advanced-attr": {
     "feature": "attr",
     "name": "attr()",
-    "baseline": false,
-    "lowDate": null,
+    "baseline": "low",
+    "lowDate": "2026-12-14",
     "highDate": null,
     "support": {
       "chrome": "133",
       "edge": "133",
       "firefox": "155",
-      "safari": null
+      "safari": "27.3"
     }
   },
   "field-sizing": {
@@ -353,14 +353,14 @@
   "dialog-polish": {
     "feature": "dialog-closedby",
     "name": "<dialog closedby>",
-    "baseline": false,
-    "lowDate": null,
+    "baseline": "low",
+    "lowDate": "2026-12-14",
     "highDate": null,
     "support": {
       "chrome": "134",
       "edge": "134",
       "firefox": "141",
-      "safari": null
+      "safari": "27.3"
     }
   },
   "interest-invokers": {
@@ -451,7 +451,7 @@
       "chrome": "139",
       "edge": "139",
       "firefox": null,
-      "safari": null
+      "safari": "27.3"
     }
   }
 }

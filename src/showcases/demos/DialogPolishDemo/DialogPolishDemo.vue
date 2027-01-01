@@ -8,8 +8,8 @@
       that Esc and outside-clicks can’t close, for the
       rare must-decide moment (use sparingly — trapping people is normally a
       trap to avoid). Styling reacts to the new <code>:open</code> pseudo-class.
-      Safari 27.2 supports neither attribute yet: there <kbd>Esc</kbd> closes
-      the takeover, and the toggletip closes only from its “?”.
+      Safari before 27.3 supports neither attribute: there <kbd>Esc</kbd>
+      closes the takeover, and the toggletip closes only from its “?”.
     </p>
 
     <div class="dialog-row">

@@ -149,12 +149,6 @@ Nothing in flight.
   animation on the main thread (bug 1818346). Trigger: the bug ships in a
   release; re-measure showcase's scroll cost and update GUIDE's scroll-driven
   rule 2.
-- **Anchor positioning's badge** stays limited until Firefox ships the
-  `position-visibility` values `anchor-valid` and `anchor-visible`, as Chrome
-  did in 157, although every engine ships the parts both anchor demos use.
-  Firefox 162, due 8 December, has them in beta (bug 2089512). Trigger: the
-  Monday bot reports the move; then delete the "badge reads limited"
-  sentences in both anchor entries in `registry.ts`.
 - **`border-shape`**, Chrome 147 only, for the anchor tooltip's arrow.
   Trigger: a second engine; the monthly routine checks.
 - **The OS text size on the web**: `<meta name="text-scale">` (Chrome 146)
