@@ -760,8 +760,8 @@ safe without one; check its tier in `modern-css.md`.
   border-radius: 16px;
 }
 
-/* Chrome/Edge 139+ for now. Guard it: everyone else simply keeps the
-   plain rounded corner — a fallback, not a failure. */
+/* Chrome/Edge 139+ and Safari 27.3+. Guard it: everyone else simply keeps
+   the plain rounded corner — a fallback, not a failure. */
 @supports (corner-shape: squircle) {
   .corner-button.squircle { corner-shape: squircle; }
   .corner-button.scoop    { corner-shape: scoop; }
@@ -893,7 +893,8 @@ safe without one; check its tier in `modern-css.md`.
 
 ```css
 .bar {
-  /* Fallback: a custom property mirrors the value until typed attr() ships. */
+  /* Fallback for browsers without typed attr(): a custom property mirrors
+     the value. */
   inline-size: calc(var(--v, 0) * 1%);
 }
 

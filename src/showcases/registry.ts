@@ -414,10 +414,7 @@ const entries: Omit<Showcase, 'tier'>[] = [
       'Tether a popover to the element that opened it, in pure CSS. ' +
       'Combined with the popover attribute (which gives keyboard ' +
       'dismissal and focus behavior for free), this replaces JS ' +
-      'positioning libraries. Interop 2026 focus area. The badge reads ' +
-      'limited because Baseline counts every part of anchor positioning, ' +
-      'including two position-visibility values that Firefox does not ship ' +
-      'yet. The parts this demo uses run in all three engines.',
+      'positioning libraries. Interop 2026 focus area.',
     links: [
       {
         label: 'MDN: anchor positioning',
@@ -446,9 +443,7 @@ const entries: Omit<Showcase, 'tier'>[] = [
       'not only hover, and meets the two 1.4.13 conditions most tooltips ' +
       'miss: hoverable and persistent. The one leg CSS ' +
       'can’t reach (Esc-to-dismiss) is called out honestly. Without anchor ' +
-      'support it falls back to a fixed above-the-trigger placement. The ' +
-      'badge reads limited for the same reason as the anchor positioning ' +
-      'entry; the anchoring itself runs in all three engines.',
+      'support it falls back to a fixed above-the-trigger placement.',
     links: [
       {
         label: 'MDN: anchor positioning',
@@ -695,7 +690,8 @@ const entries: Omit<Showcase, 'tier'>[] = [
       'even animate — the keywords are superellipse() curves, so a ' +
       'transition sweeps squircle through bevel to scoop. The ' +
       'mirror lesson of the rounded polygon() demo: nothing is clipped, so ' +
-      'no focus ring needs rescuing. Chrome and Edge 139+ for now.',
+      'no focus ring needs rescuing. Chrome and Edge 139+, Safari 27.3+; ' +
+      'Firefox not yet.',
     links: [
       {
         label: 'MDN: corner-shape',
@@ -738,7 +734,7 @@ const entries: Omit<Showcase, 'tier'>[] = [
       'attr() with types — read data attributes as lengths, colors, or ' +
       'numbers in any property, not just content. Here it drives bar widths ' +
       'straight from data-value; the percentages stay as real text. Interop ' +
-      '2026 focus area; not widely shipped yet, so a CSS-var fallback stands in.',
+      '2026 focus area; a CSS-var fallback stands in for older browsers.',
     links: [
       {
         label: 'MDN: attr()',
@@ -906,7 +902,7 @@ const entries: Omit<Showcase, 'tier'>[] = [
       'for free) and a <dialog closedby="none"> takeover that Esc and ' +
       'outside-clicks can’t dismiss, for the rare must-decide moment. Styling ' +
       'keys off the new :open pseudo-class. Interop 2026 focus area. Safari ' +
-      '27.2 supports neither attribute yet: there Esc closes the takeover, ' +
+      'before 27.3 supports neither attribute: there Esc closes the takeover, ' +
       'and the toggletip closes only from its button.',
     links: [
       {

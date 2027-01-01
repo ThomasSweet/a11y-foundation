@@ -1,5 +1,6 @@
 .bar {
-  /* Fallback: a custom property mirrors the value until typed attr() ships. */
+  /* Fallback for browsers without typed attr(): a custom property mirrors
+     the value. */
   inline-size: calc(var(--v, 0) * 1%);
 }
 

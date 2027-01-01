@@ -121,7 +121,7 @@
           Escape does not close the
           <a href="/showcase.html#showcase-dialog-polish">takeover dialog</a> on
           the showcase, because <code>closedby="none"</code> is the point of
-          that demo. Safari 27.2 does not support the attribute yet, so there
+          that demo. Safari before 27.3 does not support the attribute, so there
           Escape closes it.
         </li>
       </ul>

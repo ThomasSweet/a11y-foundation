@@ -17,11 +17,11 @@
   </entry>
   <entry>
     <id>tag:accessible-by-default.dev,2026-12-14:dialog-polish-safari-27.3</id>
-    <title>Showcase: Safari 27.3 ships &lt;dialog closedby&gt;</title>
+    <title>Showcase: Safari 27.3 ships &lt;dialog closedby&gt; and hint popovers</title>
     <link rel="alternate" href="https://accessible-by-default.dev/showcase.html#showcase-dialog-polish"/>
     <published>2026-12-14T00:00:00Z</published>
     <updated>2026-12-14T00:00:00Z</updated>
-    <summary>Safari 27.3 ships &lt;dialog closedby&gt;, the third engine, so it is Baseline newly available.</summary>
+    <summary>Safari 27.3 ships hint popovers and &lt;dialog closedby&gt;, so both are Baseline newly available.</summary>
   </entry>
   <entry>
     <id>tag:accessible-by-default.dev,2026-12-14:corner-shape-safari-27.3</id>

@@ -2,9 +2,9 @@
   <div class="attr-demo">
     <p class="attr-caption">
       Each bar's width comes straight from a <code>data-value</code> attribute
-      via typed <code>attr()</code> — no JS, no inline width. It's not shipped
-      yet, so today the demo falls back to a CSS variable mirroring the same
-      value; when <code>attr()</code> lands, the attribute alone drives it.
+      via typed <code>attr()</code> — no JS, no inline width. Where the browser
+      supports it, the attribute alone drives the bar; older browsers fall
+      back to a CSS variable mirroring the same value.
       The percentages are real text, so the data stays accessible regardless.
     </p>
 
