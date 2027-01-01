@@ -10,8 +10,8 @@
       <code>polygon()</code> appears with its border and ring intact. The
       fifth animates: hover or focus it and the corners ease from squircle
       to scoop — the keywords are <code>superellipse()</code> curves
-      underneath, so the shape sweeps through bevel on its way and the
-      ring rides along the whole time. The last fakes its notches with
+      underneath, so the shape sweeps through round and bevel on its way and
+      the ring rides along the whole time. The last fakes its notches with
       <code>clip-path</code>: clipping runs after the outline paints, and
       the ring arrives sliced off at every cut corner.
     </p>

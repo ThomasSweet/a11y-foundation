@@ -782,10 +782,12 @@ safe without one; check its tier in `modern-css.md`.
   }
 }
 
-/* The keywords are superellipse() curves underneath, so corner-shape
-   interpolates: this hover morph sweeps squircle → bevel → scoop as one
-   eased transition. Portable code carries its own motion guard — with
-   reduced motion the shape still changes, it just stops animating. */
+/* The keywords are superellipse() curves underneath (squircle 2, round 1,
+   bevel 0, scoop -1), so corner-shape interpolates: this hover morph sets
+   only squircle and scoop, and the browser eases the number between them,
+   passing round and bevel on the way. Portable code carries its own motion
+   guard — with reduced motion the shape still changes, it just stops
+   animating. */
 .morph-button {
   corner-shape: squircle;
   transition: corner-shape 0.4s ease;

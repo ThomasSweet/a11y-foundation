@@ -48,11 +48,22 @@ Nothing in flight.
 - **Fix what the evaluation found**, worst first, one change each: the
   rest of [/evaluation.html](https://accessible-by-default.dev/evaluation.html).
   The fixes change the statement's gap list, not the dated report.
-- **Playwright 1.65.1 and the axe pair**, one chore change. Its Firefox is
-  159, so drop `CFFIXED_USER_HOME` and its GUIDE bullet once Firefox launches
-  on the Mac without it; the checks package has the same setting. axe-core
-  and `@axe-core/playwright` move to 4.14.1 together; eslint 10.15 and
-  typescript-eslint 8.74 clear the dev-only minimatch advisory.
+- **Playwright 1.66 and the axe pair**, one chore change. Its Firefox is
+  162, so drop `CFFIXED_USER_HOME` and its GUIDE bullet once Firefox
+  launches on the Mac without it; the checks package has the same setting.
+  axe-core and `@axe-core/playwright` move to 4.14.1 together; eslint 10.15
+  and typescript-eslint 8.74 or later clear the dev-only minimatch advisory.
+- **Dart Sass 2**, its own chore change: 2.0.0 shipped on 2026-12-16, and
+  2.3.0 is current. Read its breaking changes first; Sass 1.106.1 builds
+  without deprecation warnings, so it should be a bump.
+- **Fixes from the CSS Wrapped 2026 review**, one change. Chrome 144 applies
+  `overscroll-behavior: contain` to boxes that do not overflow, so the wheel
+  over `.chapter-rail` scrolls nothing: delete it. `*:focus-visible` misses
+  `::scroll-marker` and `::scroll-button()`, so the carousel's dots and
+  arrows get the browser's ring. Since Chromium 154 each dot is its own Tab
+  stop, which the snippet denies. `contrast-color()` copy says guarantee
+  where the spec gives 3:1 and engines a 4.58:1 floor. `LightDarkDemo` says
+  `light-dark()` returns only colours.
 - **A media state showcase.** `:playing`, `:paused` and five more are
   Baseline since 2026-11-19 (Chrome 158, which Playwright 1.65 bundles).
   Scope it first: a short clip with captions and a transcript, native
@@ -61,9 +72,8 @@ Nothing in flight.
 - **Distribution.** Draft the blurbs once, then submit by hand:
   [brunopulis/awesome-a11y](https://github.com/brunopulis/awesome-a11y), The
   A11y Project's resources page, VoltAgent/awesome-agent-skills and the
-  awesome-claude-skills lists (the agent side is a near-empty niche), and CSS
-  newsletters for the showcase. A11y Weekly's issue 522 ran it on 19 October.
-  Add the checks package too, with its npm page and repository.
+  awesome-claude-skills lists, and CSS newsletters for the showcase. Add the
+  checks package too, with its npm page and repository.
 - **Positioning, Tier 2**, each its own change: items 3 to 10 in
   [docs/positioning-review.md](docs/positioning-review.md), plus a "last
   changed" stamp per chapter, derived from `revisions.ts`. Optional, from
@@ -122,9 +132,10 @@ Nothing in flight.
   gap.
 - **`text-fit`**, Chrome 150 only, ready for a limited-tier slot. It would
   retire images of text and SVG `textLength` hacks for display headlines
-  (1.4.5). Display type only, never body or functional text, and lead with
-  the caveat that shrinking per line can undo a reader's larger text (1.4.4).
-  When: a limited-tier slot is wanted.
+  (1.4.5). Display type only, never body or functional text. Lead with two
+  caveats (1.4.4): shrinking per line can undo a reader's larger text, and
+  uncapped `grow` in a viewport-wide box ignores it, so always cap it. When:
+  a limited-tier slot is wanted.
 - **Translucent glass again.** Glass sits at 90% because Midnight needs 87%.
   Lighter subtle text in Midnight, or a lower token for surfaces without
   text, would bring it back. When: a design reason to want it.
@@ -149,20 +160,20 @@ Nothing in flight.
   animation on the main thread (bug 1818346). Trigger: the bug ships in a
   release; re-measure showcase's scroll cost and update GUIDE's scroll-driven
   rule 2.
-- **`border-shape`**, Chrome 147 only, for the anchor tooltip's arrow.
-  Trigger: a second engine; the monthly routine checks.
+- **`border-shape`**, Chrome 147 only (WebKit is building it behind a
+  flag), for the anchor tooltip's arrow. Trigger: a second engine; the
+  monthly routine checks.
 - **The OS text size on the web**: `<meta name="text-scale">` (Chrome 146)
   and `env(preferred-text-scale)` (Chrome on Android). Trigger: a second
   engine, Safari above all, where iOS Text Size would finally reach pages.
+  First the header has to fit 320px and the container-card and cq-units
+  demos 360px at 200% OS text: both clip today (2026-12-11).
 - **`focusgroup`** (Chrome 150): arrow keys within a toolbar or tab list
   without a hand-rolled roving `tabindex`. Trigger: a second engine, or an
   Interop 2027 pick.
 - **Ubuntu 26.04 for e2e**: the job stays on `ubuntu-24.04` while
   `ubuntu-latest` moves. Trigger: GitHub dates the 24.04 image's retirement;
   then switch in a pull request of its own and read the font-dependent specs.
-- **Dart Sass 2**, targeted for December 2026. Sass 1.106.1 builds with no
-  deprecation warnings and the same CSS as 1.101, so it should be a version
-  bump. Trigger: the release; read its breaking changes first.
 
 ### Standards re-checks (dated)
 
@@ -171,21 +182,22 @@ source before touching the wording or the sources-read stamp in
 `standardsMapData.ts`.
 
 - **EN 301 549 V4.1.1** (WCAG 2.2 AA): published by ETSI, not yet cited in
-  the Official Journal; Ireland's NDA expects the citation on 16 December
-  2026. Re-check then. No edition is cited under the EAA yet (V3.2.1 only
-  under the Web Accessibility Directive), hence "reference standard" in the
-  chain. When V4.1.1 is, the chain moves to the 2.2 row as the harmonised
-  standard, and the directive and "arriving" notes change. Canada's ACA
+  the Official Journal. ETSI's schedule targets 22 January 2027 for the
+  citation; none found as of 2027-01-01. Re-check then. No edition is cited
+  under the EAA yet (V3.2.1 only under the Web Accessibility Directive),
+  hence "reference standard" in the chain. When V4.1.1 is, the chain moves
+  to the 2.2 row as the harmonised standard, and the directive and
+  "arriving" notes change. Canada's ACA
   follows CAN/ASC-EN 301 549 "as amended from time to time", today the 2024
   adoption of V3.2.1, so it stays at 2.1 AA until Canada adopts a newer
   version.
-- **WCAG 3.0**: next working draft expected Q4 2026; none since September as
-  of 2026-11-26. The 3.0 row note says "late 2026" and must follow it.
-  Candidate Recommendation snapshot targeted Q4 2027.
+- **WCAG 3.0**: the working draft expected in Q4 2026 did not come; none
+  since 10 September as of 2027-01-01. The 3.0 row note names the September
+  draft and must follow the next one. Candidate Recommendation snapshot
+  targeted Q4 2027.
 - **ADA Title II**: the April 2026 interim final rule (26 Apr 2027 and 26 Apr
-  2028) is challenged in court, with no ruling as of 2026-11-26 (the reply
-  is due 18 December at the earliest). The phase-in wording holds until one
-  lands.
+  2028) is challenged in court, with no ruling found as of 2027-01-01. The
+  phase-in wording holds until one lands.
 - **Interop 2027**: the scope is published 2027-02-04. Then re-check the
   eight "Interop 2026" labels in `src/showcases/registry.ts` and its
   dashboard link, the showcase intro's Interop link, and the Interop 2026
@@ -208,20 +220,17 @@ change both together, and re-date it.
 - **Two fluid sizes outside GUIDE's rule.** The hub headline
   (`--text-display`, a cap 1.8 times its floor) and `.chapter-no` (`4.6vw`,
   no `rem` term, 1.57 times) break the fluid-type rule. Shipping engines
-  still double them: Chrome and Firefox by 400%, and Safari's zoom scales
-  the computed size (WebKit bug 253540, 2023; not tried in Safari 27). An
-  engine that narrowed the viewport under zoom, as Chrome does, but stopped
-  at 300%, as Safari does, would reach 181% and 191% on a 1280px screen
-  (computed). The rule narrows both ranges, the headline's most: a design
-  call.
+  still double them under zoom (Safari 27 not tried), but an engine that
+  narrowed the viewport and stopped at 300% would leave both short of 200%.
+  The rule narrows both ranges, the headline's most: a design call.
 - **Rail highlight after a jump to a tall section.** The clicked link lands
-  at 0.19 to 0.61 opacity on showcase's tier groups and standard's criteria,
-  and the last link is faint at the bottom of craft, standard and showcase
-  (all three engines, 2026-10-29). A reading-line band
-  (`view-timeline-inset: 30% 65%`) fixed both and never lit two links, but
-  went dark after a jump to proof's short "Performance is accessibility"
-  at 1440x1000. Untried: a band pinned in `rem` just below the landing line.
-  Visual only; the links carry no `aria-current`.
+  at 0.19 to 0.61 opacity on showcase's tier groups and standard's criteria
+  (all three engines, 2026-10-29); a reading-line band
+  (`view-timeline-inset: 30% 65%`) fixed it but went dark after a jump to a
+  short section. The last link is faint at the bottom of craft, standard and
+  showcase: `animation-range: cover 0% scroll 100%`, gated on the `scroll`
+  range, lit it in every engine (2026-12-11, not built). Visual only; the
+  links carry no `aria-current`.
 - **Carousel slides follow the OS.** `CssCarouselDemo` colours them under
   `@include dark-mode`, a `prefers-color-scheme` query, so they ignore the
   reader's theme choice. `light-dark()` would follow it.
@@ -328,6 +337,10 @@ change both together, and re-date it.
 - `::selection` styling: the default highlight is the reader's OS setting.
 - Concentric corners: the tokens resolve to 0.
 - Counters for the testing layers: the markup does not match.
+- `at-rule()` and `named-feature()` as a showcase: nothing to see, and
+  `not` fires where a browser lacks them (Safari before 27.3). The rest of CSS
+  Wrapped 2026: Chrome only without an accessibility angle, script, or here
+  already.
 
 ---
 
@@ -347,7 +360,6 @@ change both together, and re-date it.
 - 2026-11-01: The site has a dated accessibility statement at /accessibility.html that names its gaps, and ACCESSIBILITY.md joins the repository. #116
 - 2026-11-01: The standards map's sources are re-read, and Canada's row separates the public sector date from the business one. #115
 - 2026-11-01: /checks/ links the README's Quick start and the changelog, says npm package up front, and the site moves to 0.4.0. #114
-- 2026-11-01: The checks package moves to 0.3.0, our own package skips the install wait, and npm and GitHub now point at /checks/. #113
 
 Older work is in the merged pull requests and, up to 2026-10-16, in
 [docs/history/2026.md](docs/history/2026.md).
