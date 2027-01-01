@@ -21,13 +21,13 @@ export const rowNotes: Record<string, string> = {
   wcag20: 'Also ISO/IEC 40500:2012 until 2025, when the ISO version moved to 2.2.',
   wcag21: 'The version most binding law cites today.',
   wcag22: 'The current recommendation since 2023, and ISO/IEC 40500:2025 since September 2025.',
-  wcag30: 'Nothing to cite yet; the next draft is due late 2026.',
+  wcag30: 'Nothing to cite yet; the latest working draft is from September 2026.',
 }
 
 export const arriving: Record<string, string> = {
   wcag22:
     'The European Union moves here once EN 301 549 V4.1.1 is cited in the ' +
-    'Official Journal, expected late 2026.',
+    'Official Journal, expected early 2027.',
 }
 
 export const emptyRow =

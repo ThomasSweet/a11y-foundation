@@ -688,7 +688,7 @@ const entries: Omit<Showcase, 'tier'>[] = [
       'Per-corner longhands mix treatments on one box: two bevels meeting ' +
       'in a point cut this site’s pointer tag with borders intact. They ' +
       'even animate — the keywords are superellipse() curves, so a ' +
-      'transition sweeps squircle through bevel to scoop. The ' +
+      'transition sweeps squircle through round and bevel to scoop. The ' +
       'mirror lesson of the rounded polygon() demo: nothing is clipped, so ' +
       'no focus ring needs rescuing. Chrome and Edge 139+, Safari 27.3+; ' +
       'Firefox not yet.',
